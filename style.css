@@ -1,0 +1,9 @@
+*{
+    background-color: #F8B5D8;
+}.logo img{
+    width: 100%;
+    height: 1000px;
+    display:block;
+    object-fit: cover;
+
+}
