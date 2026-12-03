@@ -2,8 +2,564 @@
     background-color: #F8B5D8;
 }.logo img{
     width: 100%;
-    height: 1000px;
+    height: 100%;
     display:block;
     object-fit: cover;
 
 }
+.Text{
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    font-size:90px;
+    color:black;
+}
+.tarjeta-gelatina{
+    position: relative;
+    background-color: #ffe8c5fb;
+    border-radius: 15px;
+    border:3px solid #fa2b96;
+    width: 550px;
+    display:flex;   
+    align-items: center;
+    gap:30px;
+    padding:20px;
+    margin-bottom: 24px;
+
+}
+.tarjeta-gelatina img{
+    width: 250px;
+    float: left;
+    height: auto;
+    object-fit: cover;
+    border-radius: 20px;
+
+}
+.contenido{
+display:flex;
+flex-direction: column;
+gap:6px;
+background-color: #ffe8c5fb;
+}
+.info{
+    font-size:25px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color:black;
+    background-color: #ffe8c5fb;
+    gap:12px;
+}
+.precio{
+  font-size:35px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color:black;
+    background-color: #ffe8c5fb;  
+    text-align: center;
+
+}
+.tarjeta-banano{
+    position: relative;
+     background-color: #ffe8c5fb;
+    border-radius: 15px;
+    border:3px solid #fa2b96;
+    width: 550px;
+    display:flex;   
+    align-items: center;
+    gap:30px;
+    padding:20px; 
+    margin-bottom: 24px;
+}
+.tarjeta-banano img{
+    width: 250px;
+    float: left;
+    height: auto;
+    object-fit: cover;
+    border-radius: 20px;    
+}
+.tarjeta-uva{
+        position: relative;
+    background-color: #ffe8c5fb;
+    border-radius: 15px;
+    border:3px solid #fa2b96;
+    width: 550px;
+    display:flex;   
+    align-items: center;
+    gap:30px;
+    padding:20px;
+    margin-bottom: 24px;    
+}
+.tarjeta-uva img{
+    width: 250px;
+    float: left;
+    height: auto;
+    object-fit: cover;
+    border-radius: 20px;    
+}
+.tarjeta-chicle{
+        position: relative;
+    background-color: #ffe8c5fb;
+    border-radius: 15px;
+    border:3px solid #fa2b96;
+    width: 550px;
+    display:flex;   
+    align-items: center;
+    gap:30px;
+    padding:20px;
+    margin-bottom: 24px;     
+}
+.tarjeta-chicle img{
+      width: 250px;
+    float: left;
+    height: auto;
+    object-fit: cover;
+    border-radius: 20px;     
+}
+.tarjeta-fresa{
+        position: relative;
+    background-color: #ffe8c5fb;
+    border-radius: 15px;
+    border:3px solid #fa2b96;
+    width: 550px;
+    display:flex;   
+    align-items: center;
+    gap:30px;
+    padding:20px;
+    margin-bottom: 24px;   
+}
+.tarjeta-fresa img{
+    width: 250px;
+    float: left;
+    height: auto;
+    object-fit: cover;
+    border-radius: 20px;     
+}
+.tarjeta-napolitano{
+        position: relative;
+    background-color: #ffe8c5fb;
+    border-radius: 15px;
+    border:3px solid #fa2b96;
+    width: 550px;
+    display:flex;   
+    align-items: center;
+    gap:30px;
+    padding:20px;
+    margin-bottom: 24px;    
+}
+.tarjeta-napolitano img{
+    width: 250px;
+    float: left;
+    height: auto;
+    object-fit: cover;
+    border-radius: 20px;   
+}
+.tarjeta-chocolate{
+        position: relative;
+    background-color: #ffe8c5fb;
+    border-radius: 15px;
+    border:3px solid #fa2b96;
+    width: 550px;
+    display:flex;   
+    align-items: center;
+    gap:30px;
+    padding:20px;
+    margin-bottom: 24px;   
+}
+.tarjeta-chocolate img{
+    width: 250px;
+    float: left;
+    height: auto;
+    object-fit: cover;
+    border-radius: 20px;    
+}
+.tarjeta-oreo{
+        position: relative;
+    background-color: #ffe8c5fb;
+    border-radius: 15px;
+    border:3px solid #fa2b96;
+    width: 550px;
+    display:flex;   
+    align-items: center;
+    gap:30px;
+    padding:20px;
+    margin-bottom: 24px;    
+}
+.tarjeta-oreo img{
+    width: 250px;
+    float: left;
+    height: auto;
+    object-fit: cover;
+    border-radius: 20px;   
+}
+.tarjeta-variedad{
+        position: relative;
+    background-color: #ffe8c5fb;
+    border-radius: 15px;
+    border:3px solid #fa2b96;
+    width: 550px;
+    display:flex;   
+    align-items: center;
+    gap:30px;
+    padding:20px;
+    margin-bottom: 24px;     
+}
+.tarjeta-variedad img{
+    width: 250px;
+    float: left;
+    height: auto;
+    object-fit: cover;
+    border-radius: 20px;    
+}
+
+.tarjeta-gelatina .logo-tarjeta{
+position: absolute;
+    top: 9px;
+    right: 9px;
+    z-index: 2;
+    box-sizing: border-box;
+    width: 48px;
+    height: 48px;
+    padding: 7px;
+    background-color: #ffd8ec;
+    border: 2px solid #fa2b96;
+    border-radius: 50%; 
+}
+.tarjeta-banano .logo-tarjeta{
+position: absolute;
+    top: 9px;
+    right: 9px;
+    z-index: 2;
+    box-sizing: border-box;
+    width: 48px;
+    height: 48px;
+    padding: 7px;
+    background-color: #ffd8ec;
+    border: 2px solid #fa2b96;
+    border-radius: 50%;     
+}
+.tarjeta-uva .logo-tarjeta{
+    position: absolute;
+    top: 9px;
+    right: 9px;
+    z-index: 2;
+    box-sizing: border-box;
+    width: 48px;
+    height: 48px;
+    padding: 7px;
+    background-color: #ffd8ec;
+    border: 2px solid #fa2b96;
+    border-radius: 50%; 
+}
+.tarjeta-chicle .logo-tarjeta{
+    position: absolute;
+    top: 9px;
+    right: 9px;
+    z-index: 2;
+    box-sizing: border-box;
+    width: 48px;
+    height: 48px;
+    padding: 7px;
+    background-color: #ffd8ec;
+    border: 2px solid #fa2b96;
+    border-radius: 50%; 
+}
+.tarjeta-fresa .logo-tarjeta{
+    position: absolute;
+    top: 9px;
+    right: 9px;
+    z-index: 2;
+    box-sizing: border-box;
+    width: 48px;
+    height: 48px;
+    padding: 7px;
+    background-color: #ffd8ec;
+    border: 2px solid #fa2b96;
+    border-radius: 50%; 
+}
+.tarjeta-chocolate .logo-tarjeta{
+    position: absolute;
+    top: 9px;
+    right: 9px;
+    z-index: 2;
+    box-sizing: border-box;
+    width: 48px;
+    height: 48px;
+    padding: 7px;
+    background-color: #ffd8ec;
+    border: 2px solid #fa2b96;
+    border-radius: 50%; 
+}
+.tarjeta-oreo .logo-tarjeta{
+    position: absolute;
+    top: 9px;
+    right: 9px;
+    z-index: 2;
+    box-sizing: border-box;
+    width: 48px;
+    height: 48px;
+    padding: 7px;
+    background-color: #ffd8ec;
+    border: 2px solid #fa2b96;
+    border-radius: 50%; 
+}
+.tarjeta-napolitano .logo-tarjeta{
+    position: absolute;
+    top: 9px;
+    right: 9px;
+    z-index: 2;
+    box-sizing: border-box;
+    width: 48px;
+    height: 48px;
+    padding: 7px;
+    background-color: #ffd8ec;
+    border: 2px solid #fa2b96;
+    border-radius: 50%; 
+}
+.tarjeta-variedad .logo-tarjeta{
+    position: absolute;
+    top: 9px;
+    right: 9px;
+    z-index: 2;
+    box-sizing: border-box;
+    width: 48px;
+    height: 48px;
+    padding: 7px;
+    background-color: #ffd8ec;
+    border: 2px solid #fa2b96;
+    border-radius: 50%; 
+}
+.completos{
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size:55px;
+    color:black;
+}
+.tarjeta-cake{
+    position: relative;
+    background-color: #ffe8c5fb;
+    border-radius: 15px;
+    border:3px solid #fa2b96;
+    width: 650px;
+    display:flex;   
+    align-items: center;
+    gap:30px;
+    padding:20px;
+    margin-bottom: 24px;    
+}
+.tarjeta-cake img{
+    width: 350px;
+    float: left;
+    height: auto;
+    object-fit: cover;
+    border-radius: 20px;    
+}
+.tarjeta-rosa-chocolate{
+    position: relative;
+    background-color: #ffe8c5fb;
+    border-radius: 15px;
+    border:3px solid #fa2b96;
+    width: 650px;
+    display:flex;   
+    align-items: center;
+    gap:30px;
+    padding:20px;
+    margin-bottom: 24px;    
+}
+.tarjeta-rosa-chocolate img{
+    width: 350px;
+    float: left;
+    height: auto;
+    object-fit: cover;
+    border-radius: 20px;    
+}
+.tarjeta-chispas{
+    position: relative;
+    background-color: #ffe8c5fb;
+    border-radius: 15px;
+    border:3px solid #fa2b96;
+    width: 650px;
+    display:flex;   
+    align-items: center;
+    gap:30px;
+    padding:20px;
+    margin-bottom: 24px;    
+}
+.tarjeta-chispas img{
+    width: 350px;
+    float: left;
+    height: auto;
+    object-fit: cover;
+    border-radius: 20px;    
+}
+.tarjeta-chispas-chocolate{
+   position: relative;
+    background-color: #ffe8c5fb;
+    border-radius: 15px;
+    border:3px solid #fa2b96;
+    width: 650px;
+    display:flex;   
+    align-items: center;
+    gap:30px;
+    padding:20px;
+    margin-bottom: 24px;    
+}
+.tarjeta-chispas-chocolate img{
+     width: 350px;
+    float: left;
+    height: auto;
+    object-fit: cover;
+    border-radius: 20px;   
+}
+.tarjeta-chocolate-cake{
+   position: relative;
+    background-color: #ffe8c5fb;
+    border-radius: 15px;
+    border:3px solid #fa2b96;
+    width: 650px;
+    display:flex;   
+    align-items: center;
+    gap:30px;
+    padding:20px;
+    margin-bottom: 24px;   
+}
+.tarjeta-chocolate-cake img{
+     width: 350px;
+    float: left;
+    height: auto;
+    object-fit: cover;
+    border-radius: 20px;    
+}
+.tarjeta-cake .logo-tarjeta{
+        position: absolute;
+    top: 9px;
+    right: 9px;
+    z-index: 2;
+    box-sizing: border-box;
+    width: 48px;
+    height: 48px;
+    padding: 7px;
+    background-color: #ffd8ec;
+    border: 2px solid #fa2b96;
+    border-radius: 50%;
+}
+.tarjeta-rosa-chocolate .logo-tarjeta{
+        position: absolute;
+    top: 9px;
+    right: 9px;
+    z-index: 2;
+    box-sizing: border-box;
+    width: 48px;
+    height: 48px;
+    padding: 7px;
+    background-color: #ffd8ec;
+    border: 2px solid #fa2b96;
+    border-radius: 50%;
+}
+.tarjeta-chispas .logo-tarjeta{
+        position: absolute;
+    top: 9px;
+    right: 9px;
+    z-index: 2;
+    box-sizing: border-box;
+    width: 48px;
+    height: 48px;
+    padding: 7px;
+    background-color: #ffd8ec;
+    border: 2px solid #fa2b96;
+    border-radius: 50%;
+}
+.tarjeta-chispas-chocolate .logo-tarjeta{
+        position: absolute;
+    top: 9px;
+    right: 9px;
+    z-index: 2;
+    box-sizing: border-box;
+    width: 48px;
+    height: 48px;
+    padding: 7px;
+    background-color: #ffd8ec;
+    border: 2px solid #fa2b96;
+    border-radius: 50%;
+}
+.tarjeta-chocolate-cake .logo-tarjeta{
+        position: absolute;
+    top: 9px;
+    right: 9px;
+    z-index: 2;
+    box-sizing: border-box;
+    width: 48px;
+    height: 48px;
+    padding: 7px;
+    background-color: #ffd8ec;
+    border: 2px solid #fa2b96;
+    border-radius: 50%;
+}
+.chocoflan{
+        font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size:55px;
+    color:black;
+}
+.tarjeta-chocoflan{
+   position: relative;
+    background-color: #ffe8c5fb;
+    border-radius: 15px;
+    border:3px solid #fa2b96;
+    width: 650px;
+    display:flex;   
+    align-items: center;
+    gap:30px;
+    padding:20px;
+    margin-bottom: 24px;    
+}
+.tarjeta-chocoflan img{
+    width: 250px;
+    float: left;
+    height: auto;
+    object-fit: cover;
+    border-radius: 20px;
+}
+.tarjeta-chocoflan .logo-tarjeta{
+    position: absolute;
+    top: 9px;
+    right: 9px;
+    z-index: 2;
+    box-sizing: border-box;
+    width: 48px;
+    height: 48px;
+    padding: 7px;
+    background-color: #ffd8ec;
+    border: 2px solid #fa2b96;
+    border-radius: 50%;    
+}
+
+.pie-pag {
+    background-color: #fa2b96;
+    padding: 20px;
+    text-align: center;
+}
+
+.reservado {
+    background-color: #fa2b96;
+    color: white;
+    font-size: 16px;
+    margin: 0;
+    padding-bottom: 15px;
+}
+
+.redes-sociales {
+    background-color: #fa2b96;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.redes-sociales img {
+    background-color: #fa2b96;
+    width: 30px;
+    height: 30px;
+    transition: transform 0.3s;
+}
+
+.redes-sociales img:hover {
+    transform: scale(1.2);
+}
+
